@@ -1,17 +1,19 @@
 {
   "domain": "air_352_x83",
-  "name": "352 Air Purifier X83",
-  "version": "1.0.0",
-  "documentation": "https://github.com/aexyun/air_352_x83",
-  "issue_tracker": "https://github.com/aexyun/air_352_x83/issues",
-  "dependencies": [],
-  "codeowners": ["@aexyun"],
+  "name": "352 Air Purifier",
+  "version": "1.5.4",
+  "documentation": "https://github.com/jack16683/ha-352-airpurifier",
+  "issue_tracker": "https://github.com/jack16683/ha-352-airpurifier/issues",
+  "dependencies": ["dhcp"],
+  "codeowners": ["@jack16683"],
   "config_flow": true,
   "iot_class": "local_push",
   "dhcp": [
     {
-      "hostname": "352air*",
       "macaddress": "009569*"
+    },
+    {
+      "registered_devices": true
     }
   ]
 }
